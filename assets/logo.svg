@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logotipo do ARA 448 Coral: coral ramificado colorido sobre areia, dentro de um círculo de água">
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd4e8"/>
+      <stop offset="1" stop-color="#0b4a6e"/>
+    </linearGradient>
+    <clipPath id="circulo"><circle cx="120" cy="120" r="112"/></clipPath>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="url(#agua)"/>
+  <g clip-path="url(#circulo)">
+    <polygon points="52,0 84,0 140,240 84,240" fill="#ffffff" opacity="0.10"/>
+    <polygon points="140,0 164,0 224,240 180,240" fill="#ffffff" opacity="0.08"/>
+    <path d="M0,196 Q70,184 130,194 T240,190 L240,240 L0,240 Z" fill="#e8d9a8"/>
+    <g stroke-linecap="round" fill="none">
+      <path d="M120,198 L120,150 M120,168 L92,138 M120,160 L150,130 M92,138 L78,112 M92,138 L104,110 M150,130 L142,102 M150,130 L168,108 M120,150 L112,118 M120,150 L132,120" stroke="#ff6b5e" stroke-width="11"/>
+      <path d="M62,202 L62,172 M62,184 L44,164 M62,180 L80,162" stroke="#ff9e57" stroke-width="9"/>
+      <path d="M182,202 L182,176 M182,188 L166,168 M182,186 L198,168" stroke="#e9e4d8" stroke-width="9"/>
+    </g>
+    <g fill="#ffd9a0">
+      <circle cx="78" cy="108" r="6"/><circle cx="104" cy="106" r="6"/>
+      <circle cx="142" cy="98" r="6"/><circle cx="170" cy="104" r="6"/>
+      <circle cx="112" cy="114" r="6"/><circle cx="134" cy="116" r="6"/>
+    </g>
+    <g>
+      <path d="M36,74 Q52,62 70,74 Q52,86 36,74 Z" fill="#ffb35e"/>
+      <path d="M38,74 L24,64 L24,84 Z" fill="#ffb35e" opacity="0.85"/>
+      <circle cx="62" cy="72" r="2.6" fill="#0d2f42"/>
+    </g>
+    <circle cx="196" cy="66" r="6" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+    <circle cx="210" cy="44" r="4" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+    <text x="120" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#12303f">448</text>
+  </g>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#0b4a6e" stroke-width="5"/>
+</svg>
